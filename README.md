@@ -5,3 +5,7 @@ Documentación de la red interna de BahíaNet.
 ## Responsable
 
 Departamento  de sistemas de Bahíanet
+
+## Versión
+
+V1.0
